@@ -1,3 +1,6 @@
+*{
+    box-sizing: border-box;
+}
 body{
     background:black url("D_szgjatekok/D_szgjatekok/kepek/black.png") repeat;
 }
@@ -24,8 +27,12 @@ body{
 .menu{
     background-color: rgb(95, 92, 92);
 }
+.kepesszoveg{
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+}
 #witcher{
-    width: 300px;
+    width: 100%;
 }
 .lablec{
     background-color: rgb(216, 216, 57);
